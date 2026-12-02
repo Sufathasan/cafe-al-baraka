@@ -11,8 +11,11 @@ A premium Bangladeshi restaurant and hotel website built as a fast, fully static
 
 ## Live site
 
-- **Live URL:** _added after GitHub Pages deployment_
-- **Repository:** _added after GitHub repository creation_
+- **Live URL:** <https://sufathasan.github.io/cafe-al-baraka/>
+- **Repository:** <https://github.com/Sufathasan/cafe-al-baraka>
+- **Hosting:** GitHub Pages, deployed from the `main` branch (`/` root).
+
+The live site was verified after deployment: all pages, the stylesheet, scripts, fonts/icons and local images return HTTP 200, and the automated browser test suite passed against the published URL.
 
 ---
 
