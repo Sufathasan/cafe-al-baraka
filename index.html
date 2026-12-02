@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafe Al Baraka — Authentic Bangladeshi Restaurant &amp; Hotel</title>
+  <meta name="description" content="Cafe Al Baraka is a premium Bangladeshi restaurant in Dhaka serving traditional kacchi biryani, hilsa, bhorta, curries and desserts with warm hospitality. Authentic taste, timeless tradition.">
+  <meta name="theme-color" content="#8B1E2D">
+  <meta name="author" content="Cafe Al Baraka">
+  <link rel="canonical" href="https://sufathasan.github.io/cafe-al-baraka/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cafe Al Baraka">
+  <meta property="og:title" content="Cafe Al Baraka — Authentic Taste, Timeless Tradition">
+  <meta property="og:description" content="Experience authentic Bangladeshi cuisine, freshly prepared with traditional recipes, quality ingredients and heartfelt hospitality.">
+  <meta property="og:url" content="https://sufathasan.github.io/cafe-al-baraka/">
+  <meta property="og:image" content="https://sufathasan.github.io/cafe-al-baraka/assets/images/og-cover.webp">
+  <meta property="og:image:alt" content="A generous spread of traditional Bangladeshi dishes">
+  <meta property="og:locale" content="en_BD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Cafe Al Baraka — Authentic Bangladeshi Restaurant">
+  <meta name="twitter:description" content="Authentic Bangladeshi cuisine, timeless tradition and heartfelt hospitality.">
+  <meta name="twitter:image" content="https://sufathasan.github.io/cafe-al-baraka/assets/images/og-cover.webp">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("cab_theme");
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+        );
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Cafe Al Baraka",
+    "description": "Premium Bangladeshi restaurant and hotel serving traditional Bangladeshi cuisine.",
+    "servesCuisine": "Bangladeshi",
+    "priceRange": "৳৳",
+    "url": "https://sufathasan.github.io/cafe-al-baraka/",
+    "image": "https://sufathasan.github.io/cafe-al-baraka/assets/images/hero-feast.webp",
+    "hasMenu": "https://sufathasan.github.io/cafe-al-baraka/menu.html",
+    "slogan": "Authentic Taste, Timeless Tradition."
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading Cafe Al Baraka">
+    <div class="page-loader__inner">
+      <div class="page-loader__mark" aria-hidden="true">AB</div>
+      <p class="page-loader__text">Cafe Al Baraka</p>
+    </div>
+  </div>
+
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <div class="announcement__group">
+        <span class="announcement__item">
+          <i class="fa-solid fa-bullhorn" aria-hidden="true"></i>
+          <span>Grand opening announcement — <strong>add your opening date &amp; offer</strong></span>
+        </span>
+        <span class="announcement__dot" aria-hidden="true"></span>
+        <span class="announcement__item">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a>
+        </span>
+      </div>
+      <span class="announcement__note">Premium Bangladeshi dining · Dhaka</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe Al Baraka</span>
+          <span class="brand__sub" lang="bn">ঢাকা • বাংলাদেশ</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="index.html#packages">Monthly Packages</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch theme">
+          <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+        </button>
+        <a class="icon-btn cart-btn" href="cart.html" aria-label="Shopping cart">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-count is-hidden" data-cart-count aria-hidden="true">0</span>
+        </a>
+        <button class="hamburger" type="button" id="hamburger" aria-label="Open menu" aria-controls="mobileNav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-nav__head">
+      <a class="brand" href="index.html">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe Al Baraka</span>
+          <span class="brand__sub" lang="bn">ঐতিহ্যের স্বাদ</span>
+        </span>
+      </a>
+      <button class="icon-btn" type="button" id="mobileNavClose" aria-label="Close menu">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <nav class="mobile-nav__links" aria-label="Mobile primary">
+      <a href="index.html" aria-current="page">Home <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="about.html">About <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="menu.html">Menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="index.html#packages">Monthly Packages <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="contact.html">Contact <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="cart.html">Cart <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></a>
+    </nav>
+    <div class="mobile-nav__foot">
+      <span class="mobile-nav__badge"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Dhaka, Bangladesh</span>
+      <p>
+        <a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a><br>
+        <a href="mailto:hello@cafealbaraka.example" data-config-email>hello@cafealbaraka.example</a>
+      </p>
+      <div class="mobile-nav__socials">
+        <a href="#" data-placeholder-link aria-label="Facebook (link placeholder)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" data-placeholder-link aria-label="Instagram (link placeholder)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="#" data-placeholder-link aria-label="YouTube (link placeholder)"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="heroTitle">
+      <img class="hero__bg" src="assets/images/hero-feast.webp" alt="A generous traditional Bangladeshi feast with curries, rice and shared dishes" width="1920" height="1080" fetchpriority="high" decoding="async">
+      <div class="hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow">Premium Bangladeshi Restaurant &amp; Hotel</p>
+          <h1 id="heroTitle">Discover the <em>Authentic Taste</em> of Bangladesh</h1>
+          <p class="hero__bn" lang="bn">বাংলার ঐতিহ্যবাহী খাবারের আসল স্বাদ</p>
+          <p class="hero__desc">
+            Experience authentic Bangladeshi cuisine, freshly prepared with traditional recipes,
+            quality ingredients, and heartfelt hospitality.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn-gold" href="menu.html">Explore Our Menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-ghost" href="menu.html">Order Now <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></a>
+          </div>
+          <ul class="hero__meta">
+            <li><i class="fa-solid fa-bowl-food" aria-hidden="true"></i> 30+ signature dishes</li>
+            <li><i class="fa-solid fa-fire-flame-curved" aria-hidden="true"></i> Made to order</li>
+            <li><i class="fa-solid fa-people-roof" aria-hidden="true"></i> Family dining</li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Chef's signature dish">
+          <div class="hero-card__media">
+            <img src="assets/images/kacchi-biryani.webp" alt="Kacchi biryani served in a traditional bowl" width="800" height="600" loading="eager" decoding="async">
+            <span class="hero-card__tag">Chef's Signature</span>
+          </div>
+          <div class="hero-card__body">
+            <p class="hero-card__eyebrow"><i class="fa-solid fa-star" aria-hidden="true"></i> House Favourite</p>
+            <h2>Kacchi Biryani</h2>
+            <p class="hero-card__bn" lang="bn">কাচ্চি বিরিয়ানি</p>
+            <div class="hero-card__foot">
+              <span class="hero-card__price">৳ 350</span>
+              <a class="hero-card__link" href="menu.html?category=biryani">See the menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </aside>
+      </div>
+      <span class="hero__scroll" aria-hidden="true">Scroll</span>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Authentic Bangladeshi Cuisine</span>
+          <span class="bn" lang="bn">ঐতিহ্যের স্বাদ</span>
+          <span>Fresh Ingredients</span>
+          <span class="bn" lang="bn">ভালোবাসার পরিবেশন</span>
+          <span>Traditional Recipes</span>
+          <span class="bn" lang="bn">পরিবারের জন্য</span>
+          <span>Warm Hospitality</span>
+          <span class="bn" lang="bn">আন্তরিক আতিথেয়তা</span>
+        </div>
+        <div class="marquee__group">
+          <span>Authentic Bangladeshi Cuisine</span>
+          <span class="bn" lang="bn">ঐতিহ্যের স্বাদ</span>
+          <span>Fresh Ingredients</span>
+          <span class="bn" lang="bn">ভালোবাসার পরিবেশন</span>
+          <span>Traditional Recipes</span>
+          <span class="bn" lang="bn">পরিবারের জন্য</span>
+          <span>Warm Hospitality</span>
+          <span class="bn" lang="bn">আন্তরিক আতিথেয়তা</span>
+        </div>
+      </div>
+    </div>
+
+    <section class="highlights section--tight" aria-labelledby="highlightsTitle">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow center">The Al Baraka Experience</p>
+          <h2 id="highlightsTitle">More than a meal — <em>a warm welcome</em></h2>
+          <p class="sub-bn" lang="bn">আন্তরিক আতিথেয়তা, ঐতিহ্যের স্বাদ</p>
+        </div>
+        <div class="highlights__grid">
+          <article class="highlight reveal">
+            <div class="highlight__icon"><i class="fa-solid fa-bowl-rice" aria-hidden="true"></i></div>
+            <h3>Authentic Bangladeshi Cuisine</h3>
+            <p class="highlight__bn" lang="bn">খাঁটি বাংলাদেশি রান্না</p>
+            <p>Recipes rooted in Bengali kitchens, cooked with the spices and patience they deserve.</p>
+          </article>
+          <article class="highlight reveal" style="--reveal-delay:.08s">
+            <div class="highlight__icon"><i class="fa-solid fa-seedling" aria-hidden="true"></i></div>
+            <h3>Fresh Ingredients</h3>
+            <p class="highlight__bn" lang="bn">টাটকা উপকরণ</p>
+            <p>Quality produce, fresh fish and whole spices selected for flavour, not shortcuts.</p>
+          </article>
+          <article class="highlight reveal" style="--reveal-delay:.16s">
+            <div class="highlight__icon"><i class="fa-solid fa-user-chef" aria-hidden="true"></i></div>
+            <h3>Experienced Chefs</h3>
+            <p class="highlight__bn" lang="bn">অভিজ্ঞ রাঁধুনি</p>
+            <p>A kitchen guided by cooks who understand the balance of Bengali spice and sweetness.</p>
+          </article>
+          <article class="highlight reveal" style="--reveal-delay:.24s">
+            <div class="highlight__icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></div>
+            <h3>Family Dining</h3>
+            <p class="highlight__bn" lang="bn">পারিবারিক পরিবেশ</p>
+            <p>A welcoming table for celebrations, everyday meals and everything in between.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="featured" aria-labelledby="featuredTitle">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <p class="eyebrow">From Our Kitchen</p>
+            <h2 id="featuredTitle">Signature dishes, <em>served with soul</em></h2>
+            <p class="sub-bn" lang="bn">আমাদের হেঁশেলের বিশেষ খাবার</p>
+          </div>
+          <a class="link-arrow" href="menu.html">View full menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="dish-grid" id="featuredGrid">
+          <!-- Rendered from js/menu.js for easy editing. -->
+        </div>
+        <noscript>
+          <p style="margin-top:1.5rem;color:#786D63">Our full menu includes kacchi biryani, beef bhuna, hilsa fry, morog polao and much more. <a href="menu.html" style="text-decoration:underline">Browse the menu page</a>.</p>
+        </noscript>
+
+        <div class="menu-disclaimer reveal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <p>
+            <strong>Sample menu &amp; prices.</strong> All dishes, prices and photographs are illustrative
+            placeholders. Edit them in <code>js/menu.js</code> and the restaurant's real pricing before launch.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" id="about" aria-labelledby="aboutTitle">
+      <div class="container about-preview__grid">
+        <div class="about-visual reveal">
+          <span class="about-visual__frame" aria-hidden="true"></span>
+          <div class="about-visual__main">
+            <img src="assets/images/about-dining.webp" alt="Warmly lit dining room at Cafe Al Baraka" width="1200" height="900" loading="lazy" decoding="async">
+          </div>
+          <div class="about-visual__detail">
+            <img src="assets/images/about-chef.webp" alt="A chef preparing food in the kitchen" width="900" height="1100" loading="lazy" decoding="async">
+          </div>
+          <div class="about-visual__stamp">
+            <span>Family<br>Recipes</span>
+            <small>Traditional</small>
+          </div>
+        </div>
+
+        <div class="about-preview__body reveal">
+          <div class="section-head">
+            <p class="eyebrow">Our Story</p>
+            <h2 id="aboutTitle">A table where <em>tradition</em> is served daily</h2>
+            <p class="sub-bn" lang="bn">যেখানে প্রতিদিন ঐতিহ্য পরিবেশন করা হয়</p>
+          </div>
+          <p>
+            Cafe Al Baraka was created around a simple idea: the food we grew up with deserves
+            a beautiful setting, thoughtful service and the time to be enjoyed properly.
+            From the first aroma of gorom masala to the last spoon of firni, every detail is
+            designed to feel familiar and celebratory at once.
+          </p>
+          <p class="bengali" lang="bn">
+            আমাদের রান্না শুধু খাবার নয় — এটি বাংলার ঘরোয়া রান্নার স্মৃতি, উৎসবের আনন্দ এবং
+            অতিথি সেবার এক আন্তরিক প্রকাশ।
+          </p>
+          <ul class="feature-list">
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Traditional recipes with a refined, contemporary presentation</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> A menu designed for sharing around the family table</li>
+            <li><i class="fa-solid fa-check" aria-hidden="true"></i> Warm, attentive hospitality from the moment you arrive</li>
+          </ul>
+          <div class="about-preview__stats">
+            <div class="stat"><strong>30+</strong><span>Signature dishes</span></div>
+            <div class="stat"><strong>7</strong><span>Menu categories</span></div>
+            <div class="stat"><strong>100%</strong><span>Made to order</span></div>
+          </div>
+          <div style="margin-top:2rem">
+            <a class="btn btn-primary" href="about.html">Read Our Story <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section packages" id="packages" aria-labelledby="packagesTitle">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow center">Monthly Meal Packages</p>
+          <h2 id="packagesTitle">A beautifully <em>simple</em> way to eat well</h2>
+          <p class="sub-bn" lang="bn">প্রতিদিনের খাবার, একটু বিশেষভাবে</p>
+          <p>
+            Thoughtfully planned monthly meals for families, students and professionals.
+            Choose a package, tell us your preferences, and we will confirm everything
+            personally over WhatsApp.
+          </p>
+        </div>
+
+        <div class="package-grid">
+          <article class="package-card reveal">
+            <div class="package-card__top">
+              <div>
+                <p class="package-card__name">Basic Package</p>
+                <p class="package-card__bn" lang="bn">বেসিক প্যাকেজ</p>
+              </div>
+              <span class="package-card__icon"><i class="fa-solid fa-bowl-food" aria-hidden="true"></i></span>
+            </div>
+            <div class="package-card__price">
+              <span class="currency">৳</span>
+              <strong>3,000</strong>
+              <span>/ month</span>
+            </div>
+            <ul class="package-card__features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> One freshly prepared meal per day</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Traditional Bangladeshi menu</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Weekly menu rotation</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Convenient monthly planning</li>
+            </ul>
+            <button class="btn btn-outline" type="button" data-package="Basic Package" data-price="৳3,000" style="--btn-fg:var(--ivory);--btn-border:rgba(212,166,74,.45)">Subscribe Now <i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
+          </article>
+
+          <article class="package-card package-card--featured reveal" style="--reveal-delay:.1s">
+            <span class="package-ribbon">Recommended</span>
+            <div class="package-card__top">
+              <div>
+                <p class="package-card__name">Standard Package</p>
+                <p class="package-card__bn" lang="bn">স্ট্যান্ডার্ড প্যাকেজ</p>
+              </div>
+              <span class="package-card__icon"><i class="fa-solid fa-utensils" aria-hidden="true"></i></span>
+            </div>
+            <div class="package-card__price">
+              <span class="currency">৳</span>
+              <strong>5,000</strong>
+              <span>/ month</span>
+            </div>
+            <ul class="package-card__features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Two freshly prepared meals per day</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Expanded menu with more variety</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Family-friendly portions</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Priority meal scheduling</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Direct WhatsApp support</li>
+            </ul>
+            <button class="btn btn-gold" type="button" data-package="Standard Package" data-price="৳5,000">Subscribe Now <i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
+          </article>
+
+          <article class="package-card reveal" style="--reveal-delay:.2s">
+            <div class="package-card__top">
+              <div>
+                <p class="package-card__name">Premium Package</p>
+                <p class="package-card__bn" lang="bn">প্রিমিয়াম প্যাকেজ</p>
+              </div>
+              <span class="package-card__icon"><i class="fa-solid fa-crown" aria-hidden="true"></i></span>
+            </div>
+            <div class="package-card__price">
+              <span class="currency">৳</span>
+              <strong>8,000</strong>
+              <span>/ month</span>
+            </div>
+            <ul class="package-card__features">
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Two meals plus a dessert daily</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Rotating chef's specials</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Flexible menu preferences</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Priority delivery scheduling</li>
+              <li><i class="fa-solid fa-check" aria-hidden="true"></i> Dedicated WhatsApp concierge</li>
+            </ul>
+            <button class="btn btn-outline" type="button" data-package="Premium Package" data-price="৳8,000" style="--btn-fg:var(--ivory);--btn-border:rgba(212,166,74,.45)">Subscribe Now <i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
+          </article>
+        </div>
+
+        <p class="package-note">
+          Sample package contents and pricing — edit them to match the restaurant. Subscribing opens a
+          WhatsApp enquiry; no automatic payment or recurring charge is created by this website.
+        </p>
+      </div>
+    </section>
+
+    <section class="section testimonials" aria-labelledby="testimonialsTitle">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow center">Kind Words</p>
+          <h2 id="testimonialsTitle">What our <em>guests</em> say</h2>
+          <p class="sub-bn" lang="bn">আমাদের অতিথিদের অনুভূতি</p>
+        </div>
+
+        <div class="testimonial-shell reveal">
+          <div class="testimonial-viewport" aria-roledescription="carousel" aria-label="Sample customer testimonials">
+            <div class="testimonial-track">
+              <div class="testimonial-slide" aria-roledescription="slide" aria-label="1 of 3">
+                <article class="testimonial-card">
+                  <span class="testimonial-card__sample"><i class="fa-solid fa-flask" aria-hidden="true"></i> Sample testimonial</span>
+                  <div class="stars" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+                  </div>
+                  <blockquote>
+                    "The kacchi biryani had that rare balance — fragrant rice, tender meat and a
+                    warmth that felt like a family kitchen. The room is beautiful without being
+                    intimidating. We stayed for hours."
+                  </blockquote>
+                  <div class="testimonial-author">
+                    <span class="testimonial-avatar" aria-hidden="true">AR</span>
+                    <div class="testimonial-author__meta">
+                      <strong>Ayesha R.</strong>
+                      <span>Sample reviewer · Dhaka</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="testimonial-slide" aria-roledescription="slide" aria-label="2 of 3">
+                <article class="testimonial-card">
+                  <span class="testimonial-card__sample"><i class="fa-solid fa-flask" aria-hidden="true"></i> Sample testimonial</span>
+                  <div class="stars" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+                  </div>
+                  <blockquote>
+                    "We brought our parents for dinner and they recognised the flavours immediately.
+                    The hilsa and the bhorta platter were the table's favourites. Service was
+                    thoughtful from start to finish."
+                  </blockquote>
+                  <div class="testimonial-author">
+                    <span class="testimonial-avatar" aria-hidden="true">TS</span>
+                    <div class="testimonial-author__meta">
+                      <strong>Tanvir S.</strong>
+                      <span>Sample reviewer · Dhaka</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+              <div class="testimonial-slide" aria-roledescription="slide" aria-label="3 of 3">
+                <article class="testimonial-card">
+                  <span class="testimonial-card__sample"><i class="fa-solid fa-flask" aria-hidden="true"></i> Sample testimonial</span>
+                  <div class="stars" aria-label="5 out of 5 stars">
+                    <i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i><i class="fa-solid fa-star" aria-hidden="true"></i>
+                  </div>
+                  <blockquote>
+                    "The monthly meal package has made our weekdays so much easier. Food arrives
+                    hot, portions are generous, and the menu changes enough to never feel repetitive."
+                  </blockquote>
+                  <div class="testimonial-author">
+                    <span class="testimonial-avatar" aria-hidden="true">NF</span>
+                    <div class="testimonial-author__meta">
+                      <strong>Nusrat F.</strong>
+                      <span>Sample reviewer · Dhaka</span>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-controls">
+            <button class="slider-btn" type="button" id="testimonialPrev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+            <div class="testimonial-dots" id="testimonialDots" aria-label="Choose testimonial"></div>
+            <button class="slider-btn" type="button" id="testimonialNext" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
+          <p class="slider-note">Illustrative sample reviews for layout preview — replace with verified customer feedback before launch.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" aria-labelledby="offersTitle">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <p class="eyebrow">Special Offers</p>
+            <h2 id="offersTitle">Reasons to gather <em>around the table</em></h2>
+            <p class="sub-bn" lang="bn">একসাথে খাওয়ার আনন্দ</p>
+          </div>
+          <a class="link-arrow" href="contact.html">Enquire about offers <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <div class="offer-grid">
+          <article class="offer-card reveal">
+            <img src="assets/images/offer-family.webp" alt="A shared table of Bangladeshi dishes for a family meal" width="1100" height="800" loading="lazy" decoding="async">
+            <div class="offer-card__content">
+              <span class="offer-card__badge"><i class="fa-solid fa-tag" aria-hidden="true"></i> Sample offer</span>
+              <h3>Family Feast</h3>
+              <p class="offer-card__bn" lang="bn">পরিবারের জন্য বিশেষ ভোজ</p>
+              <p>
+                A generous shared spread for four to six guests. Add your real offer details,
+                price and availability here.
+              </p>
+              <a class="link-arrow" href="menu.html?category=biryani">Build your feast <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+          <article class="offer-card offer-card--compact reveal" style="--reveal-delay:.1s">
+            <img src="assets/images/offer-lunch.webp" alt="A freshly prepared lunch plate" width="1100" height="800" loading="lazy" decoding="async">
+            <div class="offer-card__content">
+              <span class="offer-card__badge"><i class="fa-solid fa-clock" aria-hidden="true"></i> Sample offer</span>
+              <h3>Weekday Lunch</h3>
+              <p class="offer-card__bn" lang="bn">দুপুরের সহজ খাবার</p>
+              <p>
+                A rotating lunch plate for busy afternoons. Replace this placeholder with your
+                actual weekday menu and timing.
+              </p>
+              <a class="link-arrow" href="contact.html">Ask about lunch <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section newsletter" aria-labelledby="newsletterTitle">
+      <div class="container">
+        <div class="newsletter__panel reveal">
+          <div class="newsletter__copy">
+            <p class="eyebrow">Stay at the Table</p>
+            <h2 id="newsletterTitle">Seasonal menus, offers &amp; stories</h2>
+            <p>
+              Join our newsletter for new dishes, seasonal specials and restaurant news.
+              We will only send the good stuff.
+            </p>
+          </div>
+          <div>
+            <form class="newsletter__form" id="newsletterForm" novalidate>
+              <label class="sr-only" for="newsletterEmail">Email address</label>
+              <input type="email" id="newsletterEmail" name="email" placeholder="Your email address" autocomplete="email" required>
+              <button class="btn btn-gold" type="submit">Subscribe <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            </form>
+            <p class="form-status" id="newsletterStatus" role="status"></p>
+            <p class="newsletter__note">
+              Demo form: this static website cannot store email subscriptions by itself.
+              Connect a form service (such as Formspree) or use a mailto link before launch.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+            <span class="brand__mark" aria-hidden="true">AB</span>
+            <span class="brand__text">
+              <span class="brand__name">Cafe Al Baraka</span>
+              <span class="brand__sub" lang="bn">ঐতিহ্যের স্বাদ, ভালোবাসার পরিবেশন।</span>
+            </span>
+          </a>
+          <p>
+            Premium Bangladeshi restaurant and hotel. Traditional recipes, thoughtful hospitality
+            and a table made for sharing.
+          </p>
+          <div class="footer__socials">
+            <a href="#" data-placeholder-link aria-label="Facebook (link placeholder)" title="Add your Facebook link"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="Instagram (link placeholder)" title="Add your Instagram link"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="YouTube (link placeholder)" title="Add your YouTube link"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="TikTok (link placeholder)" title="Add your TikTok link"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-labelledby="footerExplore">
+          <h3 id="footerExplore">Explore</h3>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Food Menu</a>
+            <a href="index.html#packages">Monthly Packages</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Your Cart</a>
+          </div>
+        </nav>
+
+        <nav class="footer__col" aria-labelledby="footerMenu">
+          <h3 id="footerMenu">Menu</h3>
+          <div class="footer__links">
+            <a href="menu.html?category=rice">Rice &amp; Bhorta</a>
+            <a href="menu.html?category=meat">Meat</a>
+            <a href="menu.html?category=fish">Fish</a>
+            <a href="menu.html?category=biryani">Biryani &amp; Pulao</a>
+            <a href="menu.html?category=dessert">Desserts</a>
+            <a href="menu.html?category=drinks">Drinks</a>
+          </div>
+        </nav>
+
+        <div class="footer__col footer__col--contact" aria-labelledby="footerContact">
+          <h3 id="footerContact">Visit &amp; Contact</h3>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>[Add full restaurant address], Dhaka, Bangladesh</span></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a></li>
+            <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="#" data-config-whatsapp-link data-config-whatsapp>+880 1700-000000</a></li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@cafealbaraka.example" data-config-email>hello@cafealbaraka.example</a></li>
+            <li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Opening hours: [Add days &amp; times]</span></li>
+          </ul>
+          <span class="footer__badge"><i class="fa-solid fa-pen" aria-hidden="true"></i> Business details are placeholders</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span data-year>2026</span> Cafe Al Baraka. All rights reserved. <span aria-hidden="true">·</span> Demo content — replace placeholders before launch.</p>
+      <div class="footer__bottom-links">
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Photography via Unsplash</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" type="button" id="scrollTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <dialog class="modal" id="packageDialog" aria-labelledby="packageDialogTitle">
+    <div class="modal__head">
+      <p class="eyebrow">Monthly Meal Package</p>
+      <h2 id="packageDialogTitle"><span id="modalPackageName">Standard Package</span></h2>
+      <p><span id="modalPackagePrice">৳5,000 / month</span> · sample package</p>
+      <button class="modal__close" type="button" data-close-dialog aria-label="Close package enquiry">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <div class="modal__body">
+      <div class="summary-note summary-note--warn" style="margin:0 0 1.1rem">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+        <span>This opens a WhatsApp enquiry only. No payment is taken and no recurring subscription is created automatically.</span>
+      </div>
+      <form class="checkout-form" id="packageForm" novalidate>
+        <input type="hidden" id="selectedPackage" value="">
+        <div class="field">
+          <label for="subscriberName">Full name <span class="req">*</span></label>
+          <input type="text" id="subscriberName" name="name" placeholder="Your full name" autocomplete="name">
+          <p class="field-error" id="subscriberNameError"></p>
+        </div>
+        <div class="field">
+          <label for="subscriberPhone">Phone number <span class="req">*</span></label>
+          <input type="tel" id="subscriberPhone" name="phone" placeholder="e.g. 01712 345678" autocomplete="tel" inputmode="tel">
+          <p class="field-error" id="subscriberPhoneError"></p>
+        </div>
+        <div class="field">
+          <label for="subscriberNotes">Notes <span class="optional">(optional)</span></label>
+          <textarea id="subscriberNotes" name="notes" placeholder="Meal preferences, family size, delivery area…"></textarea>
+        </div>
+        <button class="btn btn-gold btn-block" type="submit">Send Enquiry on WhatsApp <i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
+        <p class="form-status" id="packageStatus" role="status"></p>
+      </form>
+    </div>
+    <div class="modal__foot">
+      <p>WhatsApp number is currently a placeholder. Update it in <code>js/cart.js</code> before launch.</p>
+    </div>
+  </dialog>
+
+  <script src="js/cart.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

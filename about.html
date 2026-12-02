@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us — Cafe Al Baraka | Our Story &amp; Philosophy</title>
+  <meta name="description" content="Learn about Cafe Al Baraka, a premium Bangladeshi restaurant and hotel built around traditional recipes, family hospitality, quality and careful kitchen standards.">
+  <meta name="theme-color" content="#8B1E2D">
+  <meta name="author" content="Cafe Al Baraka">
+  <link rel="canonical" href="https://sufathasan.github.io/cafe-al-baraka/about.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cafe Al Baraka">
+  <meta property="og:title" content="About — Cafe Al Baraka">
+  <meta property="og:description" content="Learn about Cafe Al Baraka, a premium Bangladeshi restaurant and hotel built around traditional recipes, family hospitality, quality and careful kitchen standards.">
+  <meta property="og:url" content="https://sufathasan.github.io/cafe-al-baraka/about.html">
+  <meta property="og:image" content="https://sufathasan.github.io/cafe-al-baraka/assets/images/og-cover.webp">
+  <meta property="og:image:alt" content="A generous spread of traditional Bangladeshi dishes">
+  <meta property="og:locale" content="en_BD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="About — Cafe Al Baraka">
+  <meta name="twitter:description" content="Learn about Cafe Al Baraka, a premium Bangladeshi restaurant and hotel built around traditional recipes, family hospitality, quality and careful kitchen standards.">
+  <meta name="twitter:image" content="https://sufathasan.github.io/cafe-al-baraka/assets/images/og-cover.webp">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("cab_theme");
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+        );
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading Cafe Al Baraka">
+    <div class="page-loader__inner">
+      <div class="page-loader__mark" aria-hidden="true">AB</div>
+      <p class="page-loader__text">Cafe Al Baraka</p>
+    </div>
+  </div>
+
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <div class="announcement__group">
+        <span class="announcement__item">
+          <i class="fa-solid fa-bullhorn" aria-hidden="true"></i>
+          <span>Grand opening announcement — <strong>add your opening date &amp; offer</strong></span>
+        </span>
+        <span class="announcement__dot" aria-hidden="true"></span>
+        <span class="announcement__item">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a>
+        </span>
+      </div>
+      <span class="announcement__note">Premium Bangladeshi dining · Dhaka</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe Al Baraka</span>
+          <span class="brand__sub" lang="bn">ঢাকা • বাংলাদেশ</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="index.html#packages">Monthly Packages</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch theme">
+          <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+        </button>
+        <a class="icon-btn cart-btn" href="cart.html" aria-label="Shopping cart">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-count is-hidden" data-cart-count aria-hidden="true">0</span>
+        </a>
+        <button class="hamburger" type="button" id="hamburger" aria-label="Open menu" aria-controls="mobileNav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-nav__head">
+      <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe Al Baraka</span>
+          <span class="brand__sub" lang="bn">ঢাকা • বাংলাদেশ</span>
+        </span>
+      </a>
+      <button class="icon-btn" type="button" id="mobileNavClose" aria-label="Close menu">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <nav class="mobile-nav__links" aria-label="Mobile primary">
+      <a href="index.html">Home <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="about.html" aria-current="page">About <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="menu.html">Menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="index.html#packages">Monthly Packages <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="contact.html">Contact <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="cart.html">Cart <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></a>
+    </nav>
+    <div class="mobile-nav__foot">
+      <span class="mobile-nav__badge"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Dhaka, Bangladesh</span>
+      <p>
+        <a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a><br>
+        <a href="mailto:hello@cafealbaraka.example" data-config-email>hello@cafealbaraka.example</a>
+      </p>
+      <div class="mobile-nav__socials">
+        <a href="#" data-placeholder-link aria-label="Facebook (link placeholder)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" data-placeholder-link aria-label="Instagram (link placeholder)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="#" data-placeholder-link aria-label="YouTube (link placeholder)"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="page-hero page-hero--image" data-bn="আমাদের গল্প" aria-labelledby="pageTitle">
+      <img class="page-hero__bg" src="assets/images/about-dining.webp" alt="Warmly lit interior of a premium restaurant" width="1200" height="900" decoding="async">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          <span aria-current="page">About</span>
+        </nav>
+        <h1 id="pageTitle">Our <em>Story</em></h1>
+        <p class="page-hero__bn" lang="bn">আমাদের গল্প</p>
+        <p class="page-hero__desc">
+          A premium Bangladeshi restaurant and hotel built around tradition, generous hospitality
+          and the belief that a good meal can bring people closer together.
+        </p>
+        <div class="page-hero__meta">
+          <span><i class="fa-solid fa-heart" aria-hidden="true"></i> Family-friendly dining</span>
+          <span><i class="fa-solid fa-seedling" aria-hidden="true"></i> Quality ingredients</span>
+          <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Dhaka, Bangladesh</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="storyTitle">
+      <div class="container story-grid">
+        <div class="story-copy reveal">
+          <div class="section-head">
+            <p class="eyebrow">Introduction</p>
+            <h2 id="storyTitle">The taste of home, <em>beautifully served</em></h2>
+            <p class="sub-bn" lang="bn">ঘরের স্বাদ, যত্নে পরিবেশন</p>
+          </div>
+          <p>
+            <strong>Cafe Al Baraka</strong> is a premium Bangladeshi restaurant and hotel created for
+            people who love the food they grew up with — and for anyone discovering it for the first time.
+            Our menu moves through rice and bhorta, slow-cooked meat, river fish, biryani and sweets,
+            with the familiar flavours of Bengali kitchens at its heart.
+          </p>
+          <p>
+            We believe luxury is not only in the room. It is in a table that is ready for you, a plate
+            that arrives hot, and the feeling that you are welcome to stay a little longer. That is the
+            hospitality we aim to offer every guest, every day.
+          </p>
+          <p class="bengali" lang="bn">
+            আল-বারাকা মানে বরকত। আমাদের প্রতিটি পদে সেই বরকতের ছোঁয়া — টাটকা উপকরণ, ধৈর্য ধরে রান্না
+            এবং অতিথির প্রতি আন্তরিক যত্ন।
+          </p>
+          <div class="story-meta">
+            <div><span>Founding year</span><strong><em>[Add founding year]</em></strong></div>
+            <div><span>Owner</span><strong><em>[Add owner name]</em></strong></div>
+            <div><span>Location</span><strong><em>[Add full address]</em></strong></div>
+            <div><span>Signature style</span><strong>Traditional Bangladeshi</strong></div>
+          </div>
+        </div>
+
+        <div class="story-visual reveal">
+          <div class="story-visual__wide">
+            <img src="assets/images/gallery-1.webp" alt="Elegant restaurant dining room with warm lighting" width="1200" height="900" loading="lazy" decoding="async">
+          </div>
+          <div class="story-visual__tall">
+            <img src="assets/images/hero-detail.webp" alt="A traditional Bangladeshi dish served in a bowl" width="1000" height="750" loading="lazy" decoding="async">
+          </div>
+          <div class="story-visual__quote">
+            <i class="fa-solid fa-quote-left" aria-hidden="true"></i>
+            <p>“Authentic taste, timeless tradition.”</p>
+            <span>Our promise to every guest</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" aria-labelledby="valuesTitle">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow center">What Guides Us</p>
+          <h2 id="valuesTitle">Mission, vision &amp; <em>values</em></h2>
+          <p class="sub-bn" lang="bn">আমাদের লক্ষ্য ও আদর্শ</p>
+        </div>
+        <div class="values-grid">
+          <article class="value-card reveal">
+            <div class="value-card__icon"><i class="fa-solid fa-compass" aria-hidden="true"></i></div>
+            <h3>Our Mission</h3>
+            <p class="value-card__bn" lang="bn">আমাদের লক্ষ্য</p>
+            <p>
+              To serve authentic Bangladeshi food with consistency, care and genuine hospitality —
+              creating a welcoming place where families and friends can gather around a generous table.
+            </p>
+          </article>
+          <article class="value-card reveal" style="--reveal-delay:.08s">
+            <div class="value-card__icon"><i class="fa-solid fa-eye" aria-hidden="true"></i></div>
+            <h3>Our Vision</h3>
+            <p class="value-card__bn" lang="bn">আমাদের স্বপ্ন</p>
+            <p>
+              To become a much-loved destination for Bangladeshi cuisine, known for preserving
+              tradition while presenting it with elegance, warmth and a distinctly modern sense of care.
+            </p>
+          </article>
+          <article class="value-card reveal" style="--reveal-delay:.16s">
+            <div class="value-card__icon"><i class="fa-solid fa-mortar-pestle" aria-hidden="true"></i></div>
+            <h3>Food Philosophy</h3>
+            <p class="value-card__bn" lang="bn">আমাদের রান্নার দর্শন</p>
+            <p>
+              Real spices, patient cooking and balance. We let the ingredients speak, keep the
+              seasoning honest, and cook in quantities that make sense for the day — never rushed.
+            </p>
+          </article>
+          <article class="value-card reveal" style="--reveal-delay:.24s">
+            <div class="value-card__icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></div>
+            <h3>Quality &amp; Hygiene</h3>
+            <p class="value-card__bn" lang="bn">গুণমান ও পরিচ্ছন্নতা</p>
+            <p>
+              Clean preparation, careful sourcing and clear kitchen standards. We treat food safety
+              as part of flavour, not a separate checklist.
+            </p>
+          </article>
+        </div>
+
+        <div class="hygiene">
+          <div class="hygiene__item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Fresh ingredients checked daily</span></div>
+          <div class="hygiene__item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Separate preparation for vegetarian dishes</span></div>
+          <div class="hygiene__item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Clean, organised kitchen workflow</span></div>
+          <div class="hygiene__item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Food handled and served with care</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="philosophyTitle">
+      <div class="container philosophy">
+        <div class="philosophy__media reveal">
+          <img src="assets/images/hero-feast.webp" alt="A generous spread of Bangladeshi curries and shared dishes" width="1920" height="1080" loading="lazy" decoding="async">
+        </div>
+        <div class="reveal">
+          <div class="section-head" style="margin-bottom:1rem">
+            <p class="eyebrow">From the Kitchen</p>
+            <h2 id="philosophyTitle">Our culinary <em>experience</em></h2>
+            <p class="sub-bn" lang="bn">আমাদের রন্ধন অভিজ্ঞতা</p>
+          </div>
+          <p style="font-size:.92rem;line-height:1.85;color:var(--muted);max-width:52ch">
+            Our kitchen is led by cooks who understand that Bangladeshi food is a balance of
+            patience, spice and generosity. From the first tempering of whole spices to the final
+            garnish, each step is treated as part of the dish.
+          </p>
+          <div class="philosophy__list">
+            <div class="philosophy__item">
+              <span class="philosophy__num">01</span>
+              <div>
+                <h3>Spices ground with intention</h3>
+                <p>Whole spices are toasted and blended for depth, not heat alone.</p>
+              </div>
+            </div>
+            <div class="philosophy__item">
+              <span class="philosophy__num">02</span>
+              <div>
+                <h3>Slow cooking where it matters</h3>
+                <p>Bhuna, rezala and kacchi are given the time their flavours need.</p>
+              </div>
+            </div>
+            <div class="philosophy__item">
+              <span class="philosophy__num">03</span>
+              <div>
+                <h3>Freshness over shortcuts</h3>
+                <p>Dishes are prepared to order, with fresh ingredients and careful seasoning.</p>
+              </div>
+            </div>
+            <div class="philosophy__item">
+              <span class="philosophy__num">04</span>
+              <div>
+                <h3>A menu for the whole table</h3>
+                <p>Vegetarian dishes, family portions and familiar favourites sit side by side.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft" aria-labelledby="chefsTitle">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow center">Behind the Dishes</p>
+          <h2 id="chefsTitle">The people at the <em>pass</em></h2>
+          <p class="sub-bn" lang="bn">আমাদের রন্ধনশিল্পী</p>
+          <p>Chef profiles are placeholders — add the restaurant's real team, roles and photographs before launch.</p>
+        </div>
+        <div class="chef-grid">
+          <article class="chef-card reveal">
+            <div class="chef-card__media">
+              <img src="assets/images/about-chef.webp" alt="Chef preparing a dish in the kitchen" width="900" height="1100" loading="lazy" decoding="async">
+            </div>
+            <div class="chef-card__body">
+              <h3>[Chef Name]</h3>
+              <p class="chef-card__role">Head Chef</p>
+              <p>Leads the kitchen with a focus on traditional technique, consistency and the balance of Bengali spice.</p>
+              <span class="chef-card__placeholder"><i class="fa-solid fa-pen" aria-hidden="true"></i> Editable placeholder</span>
+            </div>
+          </article>
+          <article class="chef-card reveal" style="--reveal-delay:.08s">
+            <div class="chef-card__media">
+              <img src="assets/images/chef-2.webp" alt="Chef working with fresh ingredients" width="900" height="1100" loading="lazy" decoding="async">
+            </div>
+            <div class="chef-card__body">
+              <h3>[Chef Name]</h3>
+              <p class="chef-card__role">Senior Chef de Partie</p>
+              <p>Oversees the biryani and rice kitchen, where patience and layering matter most.</p>
+              <span class="chef-card__placeholder"><i class="fa-solid fa-pen" aria-hidden="true"></i> Editable placeholder</span>
+            </div>
+          </article>
+          <article class="chef-card reveal" style="--reveal-delay:.16s">
+            <div class="chef-card__media">
+              <img src="assets/images/chef-3.webp" alt="Chef plating a finished dish" width="900" height="1100" loading="lazy" decoding="async">
+            </div>
+            <div class="chef-card__body">
+              <h3>[Chef Name]</h3>
+              <p class="chef-card__role">Pastry &amp; Desserts</p>
+              <p>Looks after the sweet side of the menu — firni, payesh and classic Bengali mishti.</p>
+              <span class="chef-card__placeholder"><i class="fa-solid fa-pen" aria-hidden="true"></i> Editable placeholder</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="galleryTitle">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <p class="eyebrow">A Glimpse Inside</p>
+            <h2 id="galleryTitle">Our restaurant <em>gallery</em></h2>
+            <p class="sub-bn" lang="bn">আমাদের রেস্টুরেন্টের ছবি</p>
+          </div>
+          <p style="font-size:.78rem;color:var(--muted);max-width:30ch">Select a photograph to view it larger. Gallery images are illustrative placeholders.</p>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <button class="gallery-item" type="button" data-full="assets/images/gallery-1.webp" data-caption="The main dining room" aria-label="View larger: the main dining room">
+            <img src="assets/images/gallery-1.webp" alt="The main dining room with warm lighting and set tables" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-item__icon"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+          </button>
+          <button class="gallery-item" type="button" data-full="assets/images/gallery-2.webp" data-caption="A table set for dinner" aria-label="View larger: a table set for dinner">
+            <img src="assets/images/gallery-2.webp" alt="A restaurant table set for dinner" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-item__icon"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+          </button>
+          <button class="gallery-item" type="button" data-full="assets/images/gallery-3.webp" data-caption="Warm interiors and considered details" aria-label="View larger: warm restaurant interiors">
+            <img src="assets/images/gallery-3.webp" alt="Warm restaurant interior with elegant details" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-item__icon"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+          </button>
+          <button class="gallery-item" type="button" data-full="assets/images/gallery-4.webp" data-caption="A welcoming dining space" aria-label="View larger: a welcoming dining space">
+            <img src="assets/images/gallery-4.webp" alt="Restaurant dining space with soft lighting" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-item__icon"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+          </button>
+          <button class="gallery-item" type="button" data-full="assets/images/gallery-5.webp" data-caption="Evening at Cafe Al Baraka" aria-label="View larger: evening at the restaurant">
+            <img src="assets/images/gallery-5.webp" alt="Restaurant at evening with a warm atmosphere" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-item__icon"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+          </button>
+          <button class="gallery-item" type="button" data-full="assets/images/gallery-6.webp" data-caption="Space for gatherings and celebrations" aria-label="View larger: space for gatherings">
+            <img src="assets/images/gallery-6.webp" alt="Spacious restaurant seating for gatherings" width="1200" height="900" loading="lazy" decoding="async">
+            <span class="gallery-item__icon"><i class="fa-solid fa-expand" aria-hidden="true"></i></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft section--tight" aria-labelledby="aboutCtaTitle">
+      <div class="container">
+        <div class="newsletter__panel reveal" style="padding:clamp(1.8rem,4vw,3rem)">
+          <div class="newsletter__copy">
+            <p class="eyebrow">Come Sit With Us</p>
+            <h2 id="aboutCtaTitle" style="font-size:clamp(1.7rem,3.2vw,2.5rem)">A table is waiting for you</h2>
+            <p>Explore the menu, plan a celebration or ask us about monthly meals for your family.</p>
+          </div>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+            <a class="btn btn-gold" href="menu.html">Explore the Menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-ghost" href="contact.html">Get in Touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+            <span class="brand__mark" aria-hidden="true">AB</span>
+            <span class="brand__text">
+              <span class="brand__name">Cafe Al Baraka</span>
+              <span class="brand__sub" lang="bn">ঐতিহ্যের স্বাদ, ভালোবাসার পরিবেশন।</span>
+            </span>
+          </a>
+          <p>
+            Premium Bangladeshi restaurant and hotel. Traditional recipes, thoughtful hospitality
+            and a table made for sharing.
+          </p>
+          <div class="footer__socials">
+            <a href="#" data-placeholder-link aria-label="Facebook (link placeholder)" title="Add your Facebook link"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="Instagram (link placeholder)" title="Add your Instagram link"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="YouTube (link placeholder)" title="Add your YouTube link"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="TikTok (link placeholder)" title="Add your TikTok link"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-labelledby="footerExplore">
+          <h3 id="footerExplore">Explore</h3>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Food Menu</a>
+            <a href="index.html#packages">Monthly Packages</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Your Cart</a>
+          </div>
+        </nav>
+
+        <nav class="footer__col" aria-labelledby="footerMenu">
+          <h3 id="footerMenu">Menu</h3>
+          <div class="footer__links">
+            <a href="menu.html?category=rice">Rice &amp; Bhorta</a>
+            <a href="menu.html?category=meat">Meat</a>
+            <a href="menu.html?category=fish">Fish</a>
+            <a href="menu.html?category=biryani">Biryani &amp; Pulao</a>
+            <a href="menu.html?category=dessert">Desserts</a>
+            <a href="menu.html?category=drinks">Drinks</a>
+          </div>
+        </nav>
+
+        <div class="footer__col footer__col--contact" aria-labelledby="footerContact">
+          <h3 id="footerContact">Visit &amp; Contact</h3>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>[Add full restaurant address], Dhaka, Bangladesh</span></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a></li>
+            <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="#" data-config-whatsapp-link data-config-whatsapp>+880 1700-000000</a></li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@cafealbaraka.example" data-config-email>hello@cafealbaraka.example</a></li>
+            <li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Opening hours: [Add days &amp; times]</span></li>
+          </ul>
+          <span class="footer__badge"><i class="fa-solid fa-pen" aria-hidden="true"></i> Business details are placeholders</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span data-year>2026</span> Cafe Al Baraka. All rights reserved. <span aria-hidden="true">·</span> Demo content — replace placeholders before launch.</p>
+      <div class="footer__bottom-links">
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Photography via Unsplash</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <button class="scroll-top" type="button" id="scrollTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <dialog class="lightbox" id="lightboxDialog" aria-label="Gallery image preview">
+    <button class="lightbox__close" type="button" data-close-dialog aria-label="Close image preview">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <img id="lightboxImage" src="assets/images/gallery-1.webp" alt="Restaurant gallery image" width="1200" height="900">
+    <p class="lightbox__caption" id="lightboxCaption"></p>
+  </dialog>
+
+  <script src="js/cart.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

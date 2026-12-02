@@ -1,0 +1,21 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs and local tooling
+*.log
+npm-debug.log*
+.env
+.env.local
+
+# Local build / preview artefacts
+node_modules/
+dist/
+_site/
+.cache/

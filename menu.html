@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu — Cafe Al Baraka | Traditional Bangladeshi Dishes</title>
+  <meta name="description" content="Explore the Cafe Al Baraka menu: kacchi biryani, beef bhuna, hilsa, bhorta, seasonal vegetables, desserts and drinks. Filter, search and order via WhatsApp.">
+  <meta name="theme-color" content="#8B1E2D">
+  <meta name="author" content="Cafe Al Baraka">
+  <link rel="canonical" href="https://sufathasan.github.io/cafe-al-baraka/menu.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cafe Al Baraka">
+  <meta property="og:title" content="Menu — Cafe Al Baraka">
+  <meta property="og:description" content="Explore the Cafe Al Baraka menu: kacchi biryani, beef bhuna, hilsa, bhorta, seasonal vegetables, desserts and drinks. Filter, search and order via WhatsApp.">
+  <meta property="og:url" content="https://sufathasan.github.io/cafe-al-baraka/menu.html">
+  <meta property="og:image" content="https://sufathasan.github.io/cafe-al-baraka/assets/images/og-cover.webp">
+  <meta property="og:image:alt" content="A generous spread of traditional Bangladeshi dishes">
+  <meta property="og:locale" content="en_BD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Menu — Cafe Al Baraka">
+  <meta name="twitter:description" content="Explore the Cafe Al Baraka menu: kacchi biryani, beef bhuna, hilsa, bhorta, seasonal vegetables, desserts and drinks. Filter, search and order via WhatsApp.">
+  <meta name="twitter:image" content="https://sufathasan.github.io/cafe-al-baraka/assets/images/og-cover.webp">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("cab_theme");
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+        );
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading Cafe Al Baraka">
+    <div class="page-loader__inner">
+      <div class="page-loader__mark" aria-hidden="true">AB</div>
+      <p class="page-loader__text">Cafe Al Baraka</p>
+    </div>
+  </div>
+
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <div class="announcement__group">
+        <span class="announcement__item">
+          <i class="fa-solid fa-bullhorn" aria-hidden="true"></i>
+          <span>Grand opening announcement — <strong>add your opening date &amp; offer</strong></span>
+        </span>
+        <span class="announcement__dot" aria-hidden="true"></span>
+        <span class="announcement__item">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a>
+        </span>
+      </div>
+      <span class="announcement__note">Premium Bangladeshi dining · Dhaka</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe Al Baraka</span>
+          <span class="brand__sub" lang="bn">ঢাকা • বাংলাদেশ</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html" aria-current="page">Menu</a>
+        <a href="index.html#packages">Monthly Packages</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch theme">
+          <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+        </button>
+        <a class="icon-btn cart-btn" href="cart.html" aria-label="Shopping cart">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-count is-hidden" data-cart-count aria-hidden="true">0</span>
+        </a>
+        <button class="hamburger" type="button" id="hamburger" aria-label="Open menu" aria-controls="mobileNav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-nav__head">
+      <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe Al Baraka</span>
+          <span class="brand__sub" lang="bn">ঢাকা • বাংলাদেশ</span>
+        </span>
+      </a>
+      <button class="icon-btn" type="button" id="mobileNavClose" aria-label="Close menu">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <nav class="mobile-nav__links" aria-label="Mobile primary">
+      <a href="index.html">Home <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="about.html">About <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="menu.html" aria-current="page">Menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="index.html#packages">Monthly Packages <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="contact.html">Contact <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="cart.html">Cart <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></a>
+    </nav>
+    <div class="mobile-nav__foot">
+      <span class="mobile-nav__badge"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Dhaka, Bangladesh</span>
+      <p>
+        <a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a><br>
+        <a href="mailto:hello@cafealbaraka.example" data-config-email>hello@cafealbaraka.example</a>
+      </p>
+      <div class="mobile-nav__socials">
+        <a href="#" data-placeholder-link aria-label="Facebook (link placeholder)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" data-placeholder-link aria-label="Instagram (link placeholder)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="#" data-placeholder-link aria-label="YouTube (link placeholder)"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="page-hero page-hero--image" data-bn="আমাদের খাবার" aria-labelledby="pageTitle">
+      <img class="page-hero__bg" src="assets/images/hero-detail.webp" alt="A rich Bangladeshi curry served in a traditional bowl" width="1000" height="750" decoding="async">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          <span aria-current="page">Menu</span>
+        </nav>
+        <h1 id="pageTitle">Our <em>Menu</em></h1>
+        <p class="page-hero__bn" lang="bn">আমাদের খাবার</p>
+        <p class="page-hero__desc">
+          From the nostalgia of bhorta and steamed rice to the celebration of kacchi biryani,
+          explore a menu built around the flavours of Bangladesh. Every dish is prepared to order.
+        </p>
+        <div class="page-hero__meta">
+          <span><i class="fa-solid fa-bowl-food" aria-hidden="true"></i> 35+ dishes across 7 categories</span>
+          <span><i class="fa-solid fa-leaf" aria-hidden="true"></i> Vegetarian options marked</span>
+          <span><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Order via WhatsApp</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu" aria-labelledby="menuHeading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Explore the Kitchen</p>
+          <h2 id="menuHeading">Find your <em>favourite</em></h2>
+          <p class="sub-bn" lang="bn">আপনার পছন্দের খাবার খুঁজে নিন</p>
+          <p>
+            Search by dish name, filter by category, or sort by price. Add items to your cart
+            and send the order directly through WhatsApp — no account needed.
+          </p>
+        </div>
+
+        <div class="menu-toolbar reveal">
+          <div class="menu-toolbar__row">
+            <div class="search-field">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <label class="sr-only" for="searchInput">Search the menu</label>
+              <input type="search" id="searchInput" placeholder="Search biryani, hilsa, bhorta…" autocomplete="off">
+              <button class="search-clear" type="button" id="searchClear" aria-label="Clear search">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+              </button>
+            </div>
+            <div class="toolbar-tools">
+              <div class="select-wrap">
+                <label class="sr-only" for="sortSelect">Sort dishes</label>
+                <select id="sortSelect">
+                  <option value="popular">Popular Items</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="name">Name: A–Z</option>
+                </select>
+              </div>
+              <label class="veg-toggle" for="vegOnly">
+                <input type="checkbox" id="vegOnly">
+                <span class="veg-toggle__switch" aria-hidden="true"></span>
+                <span>Vegetarian only</span>
+              </label>
+            </div>
+          </div>
+          <div class="category-tabs" id="categoryTabs" role="group" aria-label="Filter menu by category"></div>
+        </div>
+
+        <div class="menu-meta">
+          <p id="menuResultCount">Showing <strong>0</strong> dishes</p>
+          <p class="menu-meta__note">
+            <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+            <span id="menuActiveLabel">সব · All Dishes</span>
+            <span aria-hidden="true">·</span> Prices in BDT
+          </p>
+        </div>
+
+        <div class="dish-grid dish-grid--menu" id="menuGrid" aria-live="polite"></div>
+
+        <div class="menu-empty" id="menuEmpty">
+          <div class="menu-empty__icon"><i class="fa-solid fa-utensils" aria-hidden="true"></i></div>
+          <h2>No dishes match that search</h2>
+          <p>Try a different keyword, or reset the filters to see the full menu.</p>
+          <button class="btn btn-primary" type="button" id="resetFilters">Reset filters <i class="fa-solid fa-rotate-left" aria-hidden="true"></i></button>
+        </div>
+
+        <div class="menu-disclaimer">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <p>
+            <strong>Sample menu &amp; prices.</strong> These dishes, descriptions and prices are
+            editable sample content. Replace them with the restaurant's actual menu before launch in
+            <code>js/menu.js</code>. The green square marks vegetarian dishes. Please confirm allergens
+            and availability with the restaurant.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft section--tight" aria-labelledby="menuCtaTitle">
+      <div class="container">
+        <div class="newsletter__panel reveal" style="padding:clamp(1.8rem,4vw,3rem)">
+          <div class="newsletter__copy">
+            <p class="eyebrow">Planning Something Special?</p>
+            <h2 id="menuCtaTitle" style="font-size:clamp(1.7rem,3.2vw,2.5rem)">Let us host your next gathering</h2>
+            <p>Family lunches, office lunches and celebrations — talk to us about a menu built around your guests.</p>
+          </div>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-start">
+            <a class="btn btn-gold" href="contact.html">Contact Us <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-ghost" href="index.html#packages">Monthly Packages</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="menu-cart-dock" id="cartDock" aria-live="polite">
+      <div class="menu-cart-dock__info">
+        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+        <span id="cartDockCount">0 items</span>
+        <span class="menu-cart-dock__total" id="cartDockTotal">৳0</span>
+      </div>
+      <a class="btn btn-gold" href="cart.html">View Cart <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+            <span class="brand__mark" aria-hidden="true">AB</span>
+            <span class="brand__text">
+              <span class="brand__name">Cafe Al Baraka</span>
+              <span class="brand__sub" lang="bn">ঐতিহ্যের স্বাদ, ভালোবাসার পরিবেশন।</span>
+            </span>
+          </a>
+          <p>
+            Premium Bangladeshi restaurant and hotel. Traditional recipes, thoughtful hospitality
+            and a table made for sharing.
+          </p>
+          <div class="footer__socials">
+            <a href="#" data-placeholder-link aria-label="Facebook (link placeholder)" title="Add your Facebook link"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="Instagram (link placeholder)" title="Add your Instagram link"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="YouTube (link placeholder)" title="Add your YouTube link"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="TikTok (link placeholder)" title="Add your TikTok link"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-labelledby="footerExplore">
+          <h3 id="footerExplore">Explore</h3>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Food Menu</a>
+            <a href="index.html#packages">Monthly Packages</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Your Cart</a>
+          </div>
+        </nav>
+
+        <nav class="footer__col" aria-labelledby="footerMenu">
+          <h3 id="footerMenu">Menu</h3>
+          <div class="footer__links">
+            <a href="menu.html?category=rice">Rice &amp; Bhorta</a>
+            <a href="menu.html?category=meat">Meat</a>
+            <a href="menu.html?category=fish">Fish</a>
+            <a href="menu.html?category=biryani">Biryani &amp; Pulao</a>
+            <a href="menu.html?category=dessert">Desserts</a>
+            <a href="menu.html?category=drinks">Drinks</a>
+          </div>
+        </nav>
+
+        <div class="footer__col footer__col--contact" aria-labelledby="footerContact">
+          <h3 id="footerContact">Visit &amp; Contact</h3>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>[Add full restaurant address], Dhaka, Bangladesh</span></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a></li>
+            <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="#" data-config-whatsapp-link data-config-whatsapp>+880 1700-000000</a></li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@cafealbaraka.example" data-config-email>hello@cafealbaraka.example</a></li>
+            <li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Opening hours: [Add days &amp; times]</span></li>
+          </ul>
+          <span class="footer__badge"><i class="fa-solid fa-pen" aria-hidden="true"></i> Business details are placeholders</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span data-year>2026</span> Cafe Al Baraka. All rights reserved. <span aria-hidden="true">·</span> Demo content — replace placeholders before launch.</p>
+      <div class="footer__bottom-links">
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Photography via Unsplash</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <button class="scroll-top" type="button" id="scrollTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script src="js/cart.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

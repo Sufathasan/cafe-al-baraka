@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Cart — Cafe Al Baraka</title>
+  <meta name="description" content="Review your Cafe Al Baraka order, adjust quantities and send it to the restaurant through WhatsApp. Your cart is saved locally in your browser.">
+  <meta name="theme-color" content="#8B1E2D">
+  <meta name="author" content="Cafe Al Baraka">
+  <link rel="canonical" href="https://sufathasan.github.io/cafe-al-baraka/cart.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cafe Al Baraka">
+  <meta property="og:title" content="Your Cart — Cafe Al Baraka">
+  <meta property="og:description" content="Review your Cafe Al Baraka order, adjust quantities and send it to the restaurant through WhatsApp. Your cart is saved locally in your browser.">
+  <meta property="og:url" content="https://sufathasan.github.io/cafe-al-baraka/cart.html">
+  <meta property="og:image" content="https://sufathasan.github.io/cafe-al-baraka/assets/images/og-cover.webp">
+  <meta property="og:image:alt" content="A generous spread of traditional Bangladeshi dishes">
+  <meta property="og:locale" content="en_BD">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Your Cart — Cafe Al Baraka">
+  <meta name="twitter:description" content="Review your Cafe Al Baraka order, adjust quantities and send it to the restaurant through WhatsApp. Your cart is saved locally in your browser.">
+  <meta name="twitter:image" content="https://sufathasan.github.io/cafe-al-baraka/assets/images/og-cover.webp">
+
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("cab_theme");
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+        );
+      } catch (error) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+      document.documentElement.classList.add("js");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Loading Cafe Al Baraka">
+    <div class="page-loader__inner">
+      <div class="page-loader__mark" aria-hidden="true">AB</div>
+      <p class="page-loader__text">Cafe Al Baraka</p>
+    </div>
+  </div>
+
+  <div class="announcement">
+    <div class="container announcement__inner">
+      <div class="announcement__group">
+        <span class="announcement__item">
+          <i class="fa-solid fa-bullhorn" aria-hidden="true"></i>
+          <span>Grand opening announcement — <strong>add your opening date &amp; offer</strong></span>
+        </span>
+        <span class="announcement__dot" aria-hidden="true"></span>
+        <span class="announcement__item">
+          <i class="fa-solid fa-phone" aria-hidden="true"></i>
+          <a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a>
+        </span>
+      </div>
+      <span class="announcement__note">Premium Bangladeshi dining · Dhaka</span>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe Al Baraka</span>
+          <span class="brand__sub" lang="bn">ঢাকা • বাংলাদেশ</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="menu.html">Menu</a>
+        <a href="index.html#packages">Monthly Packages</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" aria-pressed="false" title="Switch theme">
+          <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+          <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+        </button>
+        <a class="icon-btn cart-btn" href="cart.html" aria-label="Shopping cart">
+          <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+          <span class="cart-count is-hidden" data-cart-count aria-hidden="true">0</span>
+        </a>
+        <button class="hamburger" type="button" id="hamburger" aria-label="Open menu" aria-controls="mobileNav" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="nav-backdrop" id="navBackdrop" hidden></div>
+
+  <aside class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="mobile-nav__head">
+      <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+        <span class="brand__mark" aria-hidden="true">AB</span>
+        <span class="brand__text">
+          <span class="brand__name">Cafe Al Baraka</span>
+          <span class="brand__sub" lang="bn">ঢাকা • বাংলাদেশ</span>
+        </span>
+      </a>
+      <button class="icon-btn" type="button" id="mobileNavClose" aria-label="Close menu">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+    <nav class="mobile-nav__links" aria-label="Mobile primary">
+      <a href="index.html">Home <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="about.html">About <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="menu.html">Menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="index.html#packages">Monthly Packages <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="contact.html">Contact <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <a href="cart.html" aria-current="page">Cart <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></a>
+    </nav>
+    <div class="mobile-nav__foot">
+      <span class="mobile-nav__badge"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Dhaka, Bangladesh</span>
+      <p>
+        <a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a><br>
+        <a href="mailto:hello@cafealbaraka.example" data-config-email>hello@cafealbaraka.example</a>
+      </p>
+      <div class="mobile-nav__socials">
+        <a href="#" data-placeholder-link aria-label="Facebook (link placeholder)"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+        <a href="#" data-placeholder-link aria-label="Instagram (link placeholder)"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+        <a href="#" data-placeholder-link aria-label="YouTube (link placeholder)"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="main">
+    <section class="page-hero" aria-labelledby="pageTitle">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          <span aria-current="page">Cart</span>
+        </nav>
+        <h1 id="pageTitle">Your <em>Cart</em></h1>
+        <p class="page-hero__bn" lang="bn">আপনার অর্ডার</p>
+        <p class="page-hero__desc">
+          Review your dishes, adjust quantities and send the order to the restaurant on WhatsApp.
+          Your cart is saved in this browser, so you can come back to it later.
+        </p>
+        <div class="page-hero__meta">
+          <span><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> <span id="cartPageCount">0 items</span></span>
+          <span><i class="fa-solid fa-lock" aria-hidden="true"></i> No account required</span>
+          <span><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp order handoff</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cart-section" id="cartPage" aria-labelledby="cartHeading">
+      <div class="container">
+        <div class="cart-layout" id="cartLayout" hidden>
+          <div>
+            <div class="cart-panel">
+              <div class="cart-panel__head">
+                <h2 id="cartHeading"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Your dishes <span class="cart-panel__count" id="cartPanelCount">0</span></h2>
+                <button class="text-btn" type="button" id="clearCartBtn">Clear cart</button>
+              </div>
+              <div class="cart-list" id="cartList"></div>
+            </div>
+
+            <div class="cart-actions-row">
+              <a class="link-arrow" href="menu.html"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Continue shopping</a>
+              <button class="text-btn" type="button" id="copyOrderBtn"><i class="fa-regular fa-copy" aria-hidden="true"></i> Copy order summary</button>
+            </div>
+          </div>
+
+          <aside class="cart-summary" aria-labelledby="summaryTitle">
+            <h2 id="summaryTitle">Order summary</h2>
+            <div class="summary-row"><span id="summaryItemsLabel">0 items</span><span id="summaryCount">0 items</span></div>
+            <div class="summary-row"><span>Subtotal</span><span id="summarySubtotal">৳0</span></div>
+            <div class="summary-row"><span>Delivery charge</span><span>To be confirmed</span></div>
+            <div class="summary-total"><span>Total</span><strong id="summaryTotal">৳0</strong></div>
+
+            <button class="btn btn-gold btn-block" type="button" id="proceedBtn">Proceed to checkout <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></button>
+            <a class="btn btn-outline btn-block" href="menu.html" style="--btn-fg:var(--text)">Add more dishes</a>
+
+            <div class="summary-note summary-note--warn">
+              <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+              <span>This site cannot process payments. Your order is sent as a WhatsApp message and confirmed by the restaurant.</span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="cart-empty" id="cartEmpty" hidden>
+          <div class="cart-empty__icon"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></div>
+          <h2>Your cart is empty</h2>
+          <p>Add a few dishes from the menu and they will appear here, ready to send to the restaurant.</p>
+          <a class="btn btn-primary" href="menu.html">Explore the menu <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+
+        <div class="checkout-panel" id="checkoutPanel">
+          <h2>Delivery details</h2>
+          <p class="checkout-panel__intro">
+            Fill in your details, then send the ready-made order through WhatsApp. Nothing is stored
+            on a server and no payment is taken by this website.
+          </p>
+
+          <form class="checkout-form" id="checkoutForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="customerName">Full name <span class="req">*</span></label>
+                <input type="text" id="customerName" name="name" placeholder="Your full name" autocomplete="name">
+                <p class="field-error" id="customerNameError"></p>
+              </div>
+              <div class="field">
+                <label for="customerPhone">Phone number <span class="req">*</span></label>
+                <input type="tel" id="customerPhone" name="phone" placeholder="e.g. 01712 345678" autocomplete="tel" inputmode="tel">
+                <p class="field-error" id="customerPhoneError"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="customerAddress">Delivery address <span class="req">*</span></label>
+              <textarea id="customerAddress" name="address" placeholder="House, road, area, city…" rows="3" autocomplete="street-address"></textarea>
+              <p class="field-error" id="customerAddressError"></p>
+            </div>
+
+            <div class="field">
+              <label for="orderNotes">Order notes <span class="optional">(optional)</span></label>
+              <textarea id="orderNotes" name="notes" placeholder="Spice level, delivery instructions, preferred time…" rows="2"></textarea>
+            </div>
+
+            <button class="btn btn-gold btn-block" type="submit">Send Order via WhatsApp <i class="fa-brands fa-whatsapp" aria-hidden="true"></i></button>
+            <p class="form-status" id="orderStatus" role="status"></p>
+            <p class="form-fineprint">
+              Your browser opens WhatsApp with a formatted order draft addressed to the restaurant.
+              You choose whether to press Send. Delivery charges and availability are confirmed by the
+              restaurant. The WhatsApp number on this demo site is a placeholder — update it in
+              <code>js/cart.js</code> before launch.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="index.html" aria-label="Cafe Al Baraka — home">
+            <span class="brand__mark" aria-hidden="true">AB</span>
+            <span class="brand__text">
+              <span class="brand__name">Cafe Al Baraka</span>
+              <span class="brand__sub" lang="bn">ঐতিহ্যের স্বাদ, ভালোবাসার পরিবেশন।</span>
+            </span>
+          </a>
+          <p>
+            Premium Bangladeshi restaurant and hotel. Traditional recipes, thoughtful hospitality
+            and a table made for sharing.
+          </p>
+          <div class="footer__socials">
+            <a href="#" data-placeholder-link aria-label="Facebook (link placeholder)" title="Add your Facebook link"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="Instagram (link placeholder)" title="Add your Instagram link"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="YouTube (link placeholder)" title="Add your YouTube link"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+            <a href="#" data-placeholder-link aria-label="TikTok (link placeholder)" title="Add your TikTok link"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-labelledby="footerExplore">
+          <h3 id="footerExplore">Explore</h3>
+          <div class="footer__links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="menu.html">Food Menu</a>
+            <a href="index.html#packages">Monthly Packages</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Your Cart</a>
+          </div>
+        </nav>
+
+        <nav class="footer__col" aria-labelledby="footerMenu">
+          <h3 id="footerMenu">Menu</h3>
+          <div class="footer__links">
+            <a href="menu.html?category=rice">Rice &amp; Bhorta</a>
+            <a href="menu.html?category=meat">Meat</a>
+            <a href="menu.html?category=fish">Fish</a>
+            <a href="menu.html?category=biryani">Biryani &amp; Pulao</a>
+            <a href="menu.html?category=dessert">Desserts</a>
+            <a href="menu.html?category=drinks">Drinks</a>
+          </div>
+        </nav>
+
+        <div class="footer__col footer__col--contact" aria-labelledby="footerContact">
+          <h3 id="footerContact">Visit &amp; Contact</h3>
+          <ul class="footer__contact">
+            <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>[Add full restaurant address], Dhaka, Bangladesh</span></li>
+            <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="tel:+8801000000000" data-config-phone>+880 1XXX-XXXXXX</a></li>
+            <li><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><a href="#" data-config-whatsapp-link data-config-whatsapp>+880 1700-000000</a></li>
+            <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:hello@cafealbaraka.example" data-config-email>hello@cafealbaraka.example</a></li>
+            <li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Opening hours: [Add days &amp; times]</span></li>
+          </ul>
+          <span class="footer__badge"><i class="fa-solid fa-pen" aria-hidden="true"></i> Business details are placeholders</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>© <span data-year>2026</span> Cafe Al Baraka. All rights reserved. <span aria-hidden="true">·</span> Demo content — replace placeholders before launch.</p>
+      <div class="footer__bottom-links">
+        <a href="menu.html">Menu</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Photography via Unsplash</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <button class="scroll-top" type="button" id="scrollTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <dialog class="confirm-modal" id="clearCartDialog" aria-labelledby="clearCartTitle">
+    <div class="confirm-modal__icon"><i class="fa-solid fa-trash-can" aria-hidden="true"></i></div>
+    <h2 id="clearCartTitle">Clear your cart?</h2>
+    <p>All dishes will be removed from your cart. This cannot be undone.</p>
+    <div class="confirm-modal__actions">
+      <button class="btn btn-outline" type="button" data-close-dialog style="--btn-fg:var(--text)">Keep items</button>
+      <button class="btn btn-primary" type="button" data-confirm-clear>Yes, clear cart</button>
+    </div>
+  </dialog>
+
+  <script src="js/cart.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
