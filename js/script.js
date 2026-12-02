@@ -295,7 +295,7 @@
       return;
     }
     newsletterStatus.textContent =
-      "Demo only: this static site cannot store subscribers yet. To receive updates, email " +
+      "This static site cannot store subscribers by itself. To join the list, email " +
       CAB.CONFIG.email +
       " or connect a form service such as Formspree.";
     newsletterStatus.className = "form-status is-success";
@@ -393,7 +393,7 @@
         status,
         opened,
         url,
-        "WhatsApp has been opened in a new tab with your message ready to send. Nothing is sent until you press Send inside WhatsApp. Note: the site currently uses a placeholder WhatsApp number — update it in js/cart.js."
+        "WhatsApp has been opened in a new tab with your message ready to send. Nothing is sent until you press Send inside WhatsApp."
       );
     });
   }
@@ -491,7 +491,7 @@
         packageStatus,
         opened,
         url,
-        "WhatsApp opened with your package enquiry. This is an enquiry only — no automatic subscription or payment has been created. The WhatsApp number is a placeholder until the restaurant replaces it."
+        "WhatsApp opened with your package enquiry. This is an enquiry only — no automatic subscription or payment has been created."
       );
     });
   }
@@ -509,19 +509,6 @@
       if (lightboxCaption) lightboxCaption.textContent = button.getAttribute("data-caption") || "";
       lightbox.showModal();
       doc.body.classList.add("modal-open");
-    });
-  });
-
-  /* ------------------------- Placeholder social links ------------------ */
-  $$("[data-placeholder-link]").forEach((link) => {
-    link.addEventListener("click", (event) => {
-      event.preventDefault();
-      if (CAB && CAB.toast) {
-        CAB.toast("Social link placeholder — add your real profile URL in the HTML.", {
-          link: false,
-          duration: 5000,
-        });
-      }
     });
   });
 

@@ -280,7 +280,7 @@
       price: 300,
       category: "biryani",
       popular: true,
-      desc: "Spiced beef and rice cooked together in the beloved Dhaka street-food style.",
+      desc: "Spiced beef and rice cooked together in the beloved Bangladeshi street-food style.",
       img: "assets/images/beef-tehari.webp",
     },
     {

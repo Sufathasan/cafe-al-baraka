@@ -1,11 +1,10 @@
 /* ==========================================================================
-   CAFE AL BARAKA — Cart engine
+   CAFE AL BARAKA — Business configuration & cart engine
+   - one central place for business details
    - localStorage persistence
    - live navbar count + toast feedback
    - cart page rendering, quantity controls, clear-cart dialog
    - checkout validation and WhatsApp order handoff
-   --------------------------------------------------------------------------
-   ✏️  EDIT THE PLACEHOLDER BUSINESS DETAILS BELOW BEFORE GOING LIVE.
    ========================================================================== */
 (function () {
   "use strict";
@@ -13,24 +12,38 @@
   const CAB = (window.CAB = window.CAB || {});
 
   /* ---------------------------------------------------------------------
-     CONFIG — editable business information
+     OFFICIAL BUSINESS CONFIGURATION
      ---------------------------------------------------------------------
-     whatsappNumber: international format, digits only. This is a DEMO
-     placeholder and will not reach a real restaurant. Replace it with the
-     restaurant's real number, e.g. "8801712345678".
+     Edit these values to update the business information used across the
+     website. `whatsapp` must be in international format with digits only.
      --------------------------------------------------------------------- */
-  const CONFIG = {
+  window.CAB_CONFIG = {
     restaurantName: "Cafe Al Baraka",
-    whatsappNumber: "8801700000000", // ← PLACEHOLDER — replace with the real number
-    whatsappDisplay: "+880 1700-000000",
-    phoneNumber: "8801000000000", // ← PLACEHOLDER — replace with the real number
-    phoneDisplay: "+880 1XXX-XXXXXX",
-    email: "hello@cafealbaraka.example",
-    address: "[Add full restaurant address], Dhaka, Bangladesh",
+    tagline: "Authentic Taste, Timeless Tradition.",
+    location: "Jamalpur Sadar Upazila, Jamalpur, Bangladesh",
+    address: "Jamalpur Sadar Upazila, Jamalpur, Bangladesh",
+    phone: "+8801713223730",
+    phoneDisplay: "+880 1713-223730",
+    whatsapp: "8801713223730",
+    whatsappDisplay: "+880 1713-223730",
+    email: "cafealbarakah26@gmail.com",
+    facebook: "https://www.facebook.com/profile.php?id=61587521286626",
+    instagram: "https://www.instagram.com/cafealbarakah/",
+    mapUrl:
+      "https://www.google.com/maps/search/?api=1&query=Jamalpur+Sadar+Upazila%2C+Jamalpur%2C+Bangladesh",
+    mapEmbed:
+      "https://www.google.com/maps?q=Jamalpur%20Sadar%20Upazila%2C%20Jamalpur%2C%20Bangladesh&z=12&output=embed",
+    logo: "assets/images/cafe-al-baraka-logo.webp",
+    logoLarge: "assets/images/cafe-al-baraka-logo-large.webp",
     currency: "৳",
     storageKey: "cab_cart_v1",
     themeKey: "cab_theme",
   };
+
+  const CONFIG = Object.assign({}, window.CAB_CONFIG, {
+    whatsappNumber: window.CAB_CONFIG.whatsapp,
+    phoneNumber: String(window.CAB_CONFIG.phone).replace(/\D/g, ""),
+  });
   CAB.CONFIG = CONFIG;
 
   /* ---------------------------- helpers -------------------------------- */
@@ -230,14 +243,23 @@
     toastTimer = setTimeout(hideToast, opts.duration || 3800);
   };
 
-  /* ------------------------ config placeholders ------------------------ */
+  /* ------------------------ central config fill ------------------------ */
   function fillConfig() {
+    document.querySelectorAll("[data-config-name]").forEach((node) => {
+      node.textContent = CONFIG.restaurantName;
+    });
+    document.querySelectorAll("[data-config-location]").forEach((node) => {
+      node.textContent = CONFIG.location;
+    });
+    document.querySelectorAll("[data-config-address]").forEach((node) => {
+      node.textContent = CONFIG.address;
+    });
     document.querySelectorAll("[data-config-whatsapp]").forEach((node) => {
       node.textContent = CONFIG.whatsappDisplay;
     });
     document.querySelectorAll("[data-config-phone]").forEach((node) => {
       node.textContent = CONFIG.phoneDisplay;
-      if (node.tagName === "A") node.href = "tel:+" + String(CONFIG.phoneNumber).replace(/\D/g, "");
+      if (node.tagName === "A") node.href = "tel:+" + CONFIG.phoneNumber;
     });
     document.querySelectorAll("[data-config-email]").forEach((node) => {
       node.textContent = CONFIG.email;
@@ -245,6 +267,23 @@
     });
     document.querySelectorAll("[data-config-whatsapp-link]").forEach((node) => {
       node.href = CAB.whatsappLink("Hello Cafe Al Baraka, I would like to ask about your menu.");
+      node.target = "_blank";
+      node.rel = "noopener noreferrer";
+      if (!node.getAttribute("aria-label")) {
+        node.setAttribute("aria-label", "Chat with Cafe Al Baraka on WhatsApp");
+      }
+    });
+    document.querySelectorAll("[data-config-facebook]").forEach((node) => {
+      node.href = CONFIG.facebook;
+    });
+    document.querySelectorAll("[data-config-instagram]").forEach((node) => {
+      node.href = CONFIG.instagram;
+    });
+    document.querySelectorAll("[data-config-map]").forEach((node) => {
+      node.href = CONFIG.mapUrl;
+    });
+    document.querySelectorAll("[data-config-map-embed]").forEach((node) => {
+      node.src = CONFIG.mapEmbed;
     });
   }
 
@@ -344,12 +383,14 @@
         index +
         1 +
         ". " +
-        line.bn +
-        " (" +
         line.en +
-        ") × " +
+        " (" +
+        line.bn +
+        ") — " +
         line.qty +
-        " — " +
+        " × " +
+        CAB.money(line.price) +
+        " = " +
         CAB.money(line.lineTotal)
       );
     });
@@ -358,17 +399,18 @@
       "*NEW ORDER — " + CONFIG.restaurantName.toUpperCase() + "*",
       "_Prepared from the website order form_",
       "",
-      "*Customer details*",
+      "*Customer information*",
       "Name: " + (value("customerName") || "—"),
       "Phone: " + (value("customerPhone") || "—"),
-      "Address: " + (value("customerAddress") || "—"),
+      "Delivery address: " + (value("customerAddress") || "—"),
       "Notes: " + (value("orderNotes") || "—"),
       "",
-      "*Order items*",
+      "*Order details*",
       rows.join("\n"),
       "",
-      "*Subtotal:* " + CAB.money(total),
       "*Items:* " + lines.reduce((n, line) => n + line.qty, 0),
+      "*Subtotal:* " + CAB.money(total),
+      "*Total:* " + CAB.money(total),
       "*Delivery charge:* To be confirmed",
       "",
       "Please confirm availability, delivery charge and timing. Thank you.",
